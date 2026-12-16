@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Mustapha Abdulsalam — Sabeer — Founder of Sabeer-Verse" />
+<img src="assets/hero.svg" width="100%" alt="Mustapha Abdulsalam, Sabeer, Founder of Sabeer-Verse" />
 
 <br/>
 
@@ -24,9 +24,9 @@
 
 **I build interfaces and products at the intersection of AI and the web.**
 
-I'm Mustapha — known as Sabeer — a frontend engineer and founder of Sabeer-Verse, based in Jigawa State, Nigeria. My work spans modern frontend engineering, AI-integrated products, and Web3 applications, with equal attention to how systems are structured and how they feel to use.
+I'm Mustapha, known as Sabeer, a frontend engineer and founder of Sabeer-Verse, based in Jigawa State, Nigeria. My work spans modern frontend engineering, AI-integrated products, and Web3 applications, with equal attention to how systems are structured and how they feel to use.
 
-I treat every product as a long-term system, not a one-off build — code that's maintainable, architecture that scales, and interfaces that respect the user's time.
+I treat every product as a long-term system, not a one-off build, code that's maintainable, architecture that scales, and interfaces that respect the user's time.
 
 </td>
 <td width="38%" valign="top">
@@ -36,7 +36,7 @@ I treat every product as a long-term system, not a one-off build — code that's
 | | |
 |---|---|
 | **Role** | Frontend Engineer · AI Builder · Web3 Developer |
-| **Company** | Sabeer-Verse — Founder |
+| **Company** | Sabeer-Verse, Founder |
 | **Location** | Jigawa State, Nigeria |
 | **Status** | Open to select collaborations |
 
@@ -46,7 +46,7 @@ I treat every product as a long-term system, not a one-off build — code that's
 
 <br/>
 
-> **Building secure, scalable, AI-powered products that solve real-world problems — through thoughtful engineering, sound architecture, and interfaces designed to last.**
+> **Building secure, scalable, AI-powered products that solve real-world problems, through thoughtful engineering, sound architecture, and interfaces designed to last.**
 
 <br/>
 
@@ -108,13 +108,13 @@ I treat every product as a long-term system, not a one-off build — code that's
 <td width="50%" valign="top">
 
 **AI Engineering**
-Designing prompt architectures and integrating language models into production workflows — using Google AI Studio, Claude, and Gemini, with a focus on reliability over novelty.
+Designing prompt architectures and integrating language models into production workflows, using Google AI Studio, Claude, and Gemini, with a focus on reliability over novelty.
 
 </td>
 <td width="50%" valign="top">
 
 **Web3 Engineering**
-Writing and deploying smart contracts with Solidity, testing and automating with Hardhat, and connecting contracts to frontend interfaces with Ethers.js — with an emphasis on security.
+Writing and deploying smart contracts with Solidity, testing and automating with Hardhat, and connecting contracts to frontend interfaces with Ethers.js, with an emphasis on security.
 
 </td>
 </tr>
@@ -209,7 +209,7 @@ An AI-powered development platform designed to help build modern applications th
 </div>
 
 <details>
-<summary><strong>Contribution snake — one-time setup</strong></summary>
+<summary><strong>Contribution snake, one-time setup</strong></summary>
 
 <br/>
 
@@ -219,12 +219,12 @@ Place `snake.yml` at `.github/workflows/snake.yml` in the `sabeerhub/sabeerhub` 
 
 <!--
 ==================================================
-REPOSITORY HIGHLIGHTS — DISABLED
+REPOSITORY HIGHLIGHTS, DISABLED
 ==================================================
 Hidden until repositories are public and ready to showcase.
 To enable: remove this comment wrapper and replace
 REPO-OWNER/REPO-NAME with real repos. Visual language
-matches the rest of the README — no other edits needed.
+matches the rest of the README, no other edits needed.
 
 ### Repository Highlights
 
@@ -250,16 +250,16 @@ matches the rest of the README — no other edits needed.
 
 ### Milestones
 
-— Founded **Sabeer-Verse** as an independent product studio
-— Actively building five products in parallel across AI, fintech, and communication
-— Working across the full stack — frontend, backend, database, and smart contracts
-— Integrating production AI workflows using Google AI Studio, Claude, and Gemini
+• Founded **Sabeer-Verse** as an independent product studio
+• Actively building five products in parallel across AI, fintech, and communication
+• Working across the full stack, frontend, backend, database, and smart contracts
+• Integrating production AI workflows using Google AI Studio, Claude, and Gemini
 
 <sub>This section grows as new milestones are reached.</sub>
 
 <br/>
 
-> I build software the same way whether it's public or private: with clear boundaries, minimal surface area, and code that someone else can read without asking me first. I open source selectively — when a project is shared, it's stable enough to be depended on.
+> I build software the same way whether it's public or private: with clear boundaries, minimal surface area, and code that someone else can read without asking me first. I open source selectively, when a project is shared, it's stable enough to be depended on.
 
 <br/>
 
@@ -277,10 +277,10 @@ matches the rest of the README — no other edits needed.
 
 <br/><br/>
 
-<em>"Good software is not the one that impresses on day one — it's the one that still makes sense a year later."</em>
+<em>"Good software is not the one that impresses on day one, it's the one that still makes sense a year later."</em>
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="Mustapha Abdulsalam — Sabeer-Verse — Building the future" />
+<img src="assets/footer.svg" width="100%" alt="Mustapha Abdulsalam, Sabeer-Verse, Building the future" />
 
 </div>
